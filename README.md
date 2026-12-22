@@ -87,6 +87,28 @@ Further evaluation using precision, recall, F1-score and a confusion matrix woul
 
 ![Model Comparison](model_comparison.svg)
 
+### Best Model: Tuned Random Forest
+
+**Best hyperparameters:**
+
+- Number of estimators: 100
+- Maximum depth: 8
+- Minimum samples per leaf: 10
+- Minimum samples split: 2
+- Class weight: None
+
+### Cross-Validation
+
+5-fold cross-validation balanced accuracy: **53.14%**
+
+### Final Test Performance
+
+- Accuracy: **54.67%**
+- Balanced Accuracy: **54.62%**
+- Approved recall: **53%**
+- Rejected recall: **56%**
+
+The tuned Random Forest showed a modest improvement over the initial models, with more balanced performance across both classes.
 
 ## 🚀 Getting Started
 
