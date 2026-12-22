@@ -1,2 +1,108 @@
-# Loan_Repayment_Prediction
-Loan Repayment Prediction A machine learning project that predicts whether a borrower will repay a loan based on financial and demographic features. The project includes data preprocessing, exploratory analysis, feature engineering, model training, and performance evaluation.
+
+# 💳 Loan Repayment Prediction
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Domain-Machine%20Learning-blue?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Language-Python-yellow?style=for-the-badge&logo=python"/>
+  <img src="https://img.shields.io/badge/Project-Classification-success?style=for-the-badge"/>
+</p>
+
+## 📌 Project Overview
+
+Loan repayment prediction is a machine learning project designed to predict whether a borrower is likely to repay a loan using financial and demographic features.
+
+The project explores the end-to-end machine learning workflow, from data preprocessing and exploratory data analysis to feature engineering, model training and performance evaluation.
+
+## 🎯 Problem Statement
+
+Financial institutions need reliable ways to assess loan repayment risk.
+
+This project explores how machine learning can use borrower information to support data-driven loan repayment predictions.
+
+## 🎯 Objectives
+
+- Understand the dataset and its features.
+- Perform data cleaning and preprocessing.
+- Conduct exploratory data analysis (EDA).
+- Explore feature engineering.
+- Train machine learning models.
+- Evaluate model performance.
+
+## 📂 Repository Structure
+
+```text
+Loan_Repayment_Prediction/
+│
+├── Loan_Repayment_Prediction.ipynb
+├── loan_repayment_data.csv
+└── README.md
+```
+
+## ⚙️ Project Workflow
+
+1. Data loading
+2. Data inspection and preprocessing
+3. Exploratory data analysis
+4. Feature engineering
+5. Model training
+6. Model evaluation
+
+## 🛠️ Technologies
+
+- Python
+- Jupyter Notebook
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+
+## 📈 Results
+
+Model performance and evaluation metrics are documented in the project notebook.
+
+## 🚀 Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/soham-fast/Loan_Repayment_Prediction.git
+```
+
+Navigate to the project:
+
+```bash
+cd Loan_Repayment_Prediction
+```
+
+Install the commonly used libraries:
+
+```bash
+pip install pandas numpy matplotlib seaborn scikit-learn jupyter
+```
+
+Launch Jupyter Notebook:
+
+```bash
+jupyter notebook
+```
+
+Open `Loan_Repayment_Prediction.ipynb` to explore the analysis and implementation.
+
+## 🔮 Future Improvements
+
+- Compare additional classification algorithms.
+- Perform systematic hyperparameter tuning.
+- Improve model interpretability.
+- Explore methods for handling class imbalance.
+- Evaluate generalisation on unseen data.
+
+## 👨‍💻 Author
+
+**Soham Kadam**
+
+[GitHub Profile](https://github.com/soham-fast)
+
+---
+
+⭐ If you find this project interesting, consider giving the repository a star!
