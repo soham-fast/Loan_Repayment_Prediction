@@ -57,9 +57,31 @@ Loan_Repayment_Prediction/
 - Seaborn
 - Scikit-learn
 
-## 📈 Results
+## 📈 Model Results
 
-Model performance and evaluation metrics are documented in the project notebook.
+A Decision Tree Classifier was implemented using the entropy criterion.
+
+### Model Configuration
+
+| Parameter | Value |
+|---|---|
+| Algorithm | Decision Tree Classifier |
+| Criterion | Entropy |
+| Maximum Depth | 3 |
+| Minimum Samples per Leaf | 5 |
+| Train-Test Split | 70:30 |
+| Random State | 100 |
+
+### Performance
+
+| Metric | Score |
+|---|---:|
+| Accuracy | 54.0% |
+
+The model achieved an accuracy of 54.0% on the test dataset.
+
+Further evaluation using precision, recall, F1-score and a confusion matrix would help provide a more complete understanding of model performance.
+
 
 ## 🚀 Getting Started
 
