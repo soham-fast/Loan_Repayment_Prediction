@@ -110,6 +110,14 @@ Further evaluation using precision, recall, F1-score and a confusion matrix woul
 
 The tuned Random Forest showed a modest improvement over the initial models, with more balanced performance across both classes.
 
+
+### Tuned Random Forest — Confusion Matrix
+
+![Tuned Random Forest Confusion Matrix](tuned_random_forest_confusion_matrix.png)
+
+The tuned model correctly classified 164 out of 300 test samples.
+
+
 ## 🚀 Getting Started
 
 Clone the repository:
