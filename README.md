@@ -83,6 +83,11 @@ The model achieved an accuracy of 54.0% on the test dataset.
 Further evaluation using precision, recall, F1-score and a confusion matrix would help provide a more complete understanding of model performance.
 
 
+## 📊 Model Comparison
+
+![Model Comparison](model_comparison.svg)
+
+
 ## 🚀 Getting Started
 
 Clone the repository:
