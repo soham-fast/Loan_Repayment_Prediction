@@ -87,6 +87,63 @@ Further evaluation using precision, recall, F1-score and a confusion matrix woul
 
 ![Model Comparison](model_comparison.svg)
 
+## Model Evaluation & Explainability
+
+To understand model behaviour beyond accuracy, additional experiments were conducted using cross-validation, SHAP explainability, feature importance, mutual information and statistical analysis.
+
+### Model Comparison
+
+Models were evaluated using 5-fold stratified cross-validation with balanced accuracy.
+
+| Model | Mean Balanced Accuracy | Standard Deviation |
+|---|---:|---:|
+| Decision Tree | 48.86% | 2.10% |
+| Logistic Regression | 53.43% | 4.64% |
+| Random Forest | 53.14% | 2.81% |
+
+Logistic Regression achieved the highest mean balanced accuracy in this experiment, although the differences between models were small.
+
+![Model Comparison](assets/model_comparison_cv.png)
+
+### Feature Explainability
+
+SHAP analysis was performed on the Decision Tree model to investigate feature contributions towards rejection predictions.
+
+![SHAP Feature Importance](assets/shap_feature_importance.png)
+
+![SHAP Beeswarm](assets/shap_beeswarm.png)
+
+The analysis identified `last_payment` as the most influential feature in the fitted Decision Tree, followed by `house_number`.
+
+### Feature Analysis
+
+Multiple methods were used to investigate feature relevance.
+
+![Feature Analysis Dashboard](assets/feature_analysis_dashboard.png)
+
+Key observations:
+- `last_payment` had the highest Decision Tree importance and mean absolute SHAP value.
+- `initial_payment` had the highest estimated mutual information.
+- `house_number` showed high model importance but questionable real-world relevance due to its high uniqueness.
+- `credit_score` was not used by the fitted Decision Tree.
+
+### Logistic Regression Evaluation
+
+The Logistic Regression model was also evaluated on the held-out test set.
+
+![Confusion Matrix](assets/logistic_regression_confusion_matrix.png)
+
+- Test accuracy: 49.00%
+- Test balanced accuracy: 49.09%
+- Correct predictions: 147 out of 300.
+
+### Limitations and Future Improvements
+
+- Current predictive performance is close to chance.
+- Feature relationships and model generalisation require further investigation.
+- The high uniqueness of `house_number` raises concerns about its usefulness as a predictive feature.
+- Future work includes additional feature engineering, improved data quality assessment, feature selection and validation on an independent dataset.
+
 ### Best Model: Tuned Random Forest
 
 **Best hyperparameters:**
